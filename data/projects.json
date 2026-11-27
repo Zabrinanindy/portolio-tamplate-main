@@ -168,6 +168,237 @@
       "gallery": [],
       "repositoryUrl": "https://github.com/Zabrinanindy/web-ice-cream",
       "liveUrl": "https://eskrim-enak.netlify.app/"
+    },
+    {
+      "id": "project-006",
+      "slug": "web-portfolio",
+      "title": "Web Personal Portfolio",
+      "shortDescription": "Website portofolio personal untuk menampilkan hasil project berupa desain dan pengembangan website serta aplikasi.",
+      "description": "Web Portfolio merupakan proyek website personal yang dirancang untuk merangkum profil profesional, keahlian teknis, serta daftar karya proyek web dan desain visual dalam satu halaman yang ringkas.",
+      "thumbnail": "/assets/proyek/proyek6.png",
+      "category": "Web Development",
+      "featured": false,
+      "status": "Completed",
+      "year": 2025,
+      "role": "Frontend Web Developer",
+      "technologies": [
+        "React",
+        "Javascript"
+      ],
+      "problem": "Diperlukan media portofolio daring yang rapi dan mudah diakses oleh perekrut maupun klien untuk meninjau hasil karya terdahulu.",
+      "solution": "Merancang dan mengimplementasikan website portofolio yang fokus pada keterbacaan informasi, showcase proyek, dan kemudahan kontak.",
+      "features": [
+        "Ringkasan profil dan daftar keahlian utama",
+        "Showcase proyek dengan tautan pratinjau",
+        "Formulir kontak langsung dan tautan media sosial",
+        "Tampilan bersih dan cepat dimuat"
+      ],
+      "contributions": [
+        "Merancang wireframe website sebelum tahap coding",
+        "Mengimplementasikan kode frontend menggunakan React dan JavaScript"
+      ],
+      "gallery": [],
+      "repositoryUrl": "https://github.com/Zabrinanindy/portolio-tamplate-main",
+      "liveUrl": "https://zabrinaportofolio.vercel.app/"
+    },
+    {
+      "id": "project-007",
+      "slug": "lampung-folk",
+      "title": "Lampung Folk: Desain Feed Instagram",
+      "shortDescription": "Perancangan konten visual media sosial berupa feed Instagram, infografis, dan materi promosi untuk memperkenalkan budaya, pariwisata, serta informasi seputar Lampung.",
+      "description": "Desain Feed Instagram Lampung Folk merupakan proyek kreatif yang berfokus pada pengembangan konten visual untuk kebutuhan publikasi media sosial. Proyek ini mencakup pembuatan desain feed Instagram, infografis mengenai data dan statistik Lampung, serta berbagai materi promosi untuk menyampaikan informasi secara menarik dan informatif dengan tetap mempertahankan konsistensi identitas visual.",
+      "thumbnail": "/assets/proyek/proyek7.png",
+      "category": "Graphic Design",
+      "featured": false,
+      "status": "Completed",
+      "year": 2026,
+      "role": "Graphic Designer",
+      "technologies": [
+        "Canva",
+        "Adobe Photoshop",
+        "Graphic Design"
+      ],
+      "problem": "Media sosial membutuhkan konten visual yang menarik dan informatif untuk menyampaikan informasi lokal, mempromosikan pariwisata, serta memperkenalkan budaya Lampung kepada masyarakat luas.",
+      "solution": "Mengembangkan konten Instagram dan infografis dengan menggabungkan informasi, tata letak yang menarik, serta elemen visual yang konsisten untuk mendukung publikasi digital Lampung Folk.",
+      "features": [
+        "Desain feed Instagram dan konten promosi",
+        "Infografis mengenai data dan statistik Lampung",
+        "Konten visual promosi pariwisata dan bisnis lokal",
+        "Konsistensi identitas visual pada publikasi media sosial"
+      ],
+      "contributions": [
+        "Mendesain dan mengedit lebih dari 100 konten feed Instagram",
+        "Membuat infografis mengenai data dan statistik Lampung",
+        "Mengembangkan berbagai materi visual untuk kebutuhan media sosial",
+        "Menjaga konsistensi visual dan keterbacaan informasi pada setiap konten"
+      ],
+      "gallery": [],
+      "repositoryUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "project-008",
+      "slug": "gajahlah-kebersihan",
+      "title": "Gajahlah Kebersihan: Desain Feed Instagram",
+      "shortDescription": "Perancangan konten visual edukatif, dokumentasi kegiatan relawan, dan kampanye media sosial untuk meningkatkan kesadaran masyarakat terhadap pelestarian lingkungan.",
+      "description": "Desain Feed Instagram Gajahlah Kebersihan merupakan proyek kreatif yang berfokus pada pengembangan materi komunikasi visual untuk organisasi yang bergerak di bidang kesadaran lingkungan. Proyek ini mencakup pembuatan konten edukatif Instagram, dokumentasi kegiatan relawan, serta pengolahan dokumentasi kegiatan menjadi konten visual informatif untuk mendukung kampanye pelestarian lingkungan dan meningkatkan partisipasi masyarakat.",
+      "thumbnail": "/assets/proyek/proyek8.png",
+      "category": "Graphic Design",
+      "featured": false,
+      "status": "Completed",
+      "year": 2025,
+      "role": "Media Creative",
+      "technologies": [
+        "Canva",
+        "Adobe Photoshop",
+        "Graphic Design"
+      ],
+      "problem": "Kampanye lingkungan membutuhkan media komunikasi visual yang menarik untuk menyampaikan pesan edukatif, mendokumentasikan kegiatan masyarakat, dan meningkatkan partisipasi publik dalam pelestarian lingkungan.",
+      "solution": "Mengembangkan konten Instagram yang informatif dan menarik melalui kombinasi desain grafis, informasi edukatif, serta dokumentasi kegiatan relawan untuk mendukung kampanye kesadaran lingkungan.",
+      "features": [
+        "Desain feed dan carousel Instagram",
+        "Konten edukasi dan kampanye kesadaran lingkungan"
+      ],
+      "contributions": [
+        "Mendesain dan mengedit lebih dari 45 slide konten feed Instagram",
+        "Mengolah dokumentasi kegiatan menjadi konten media sosial yang informatif",
+        "Membuat materi visual untuk mendukung kampanye kesadaran lingkungan"
+      ],
+      "gallery": [],
+      "repositoryUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "project-009",
+      "slug": "banana-chips-packaging-design",
+      "title": "Desain Kemasan Keripik Pisang",
+      "shortDescription": "Perancangan desain kemasan keripik pisang cokelat dan poster promosi sebagai proyek akhir pelatihan Junior Graphic Designer.",
+      "description": "Desain Kemasan Banana Chips merupakan proyek desain grafis yang dikerjakan sebagai tugas akhir pelatihan Junior Graphic Designer. Proyek ini berfokus pada pembuatan kemasan produk dan materi promosi keripik pisang cokelat dengan menerapkan prinsip komunikasi visual, branding produk, serta ilustrasi kreatif untuk menghasilkan tampilan produk yang menarik.",
+      "thumbnail": "/assets/proyek/proyek9.png",
+      "category": "Graphic Design",
+      "featured": false,
+      "status": "Completed",
+      "year": 2024,
+      "role": "Graphic Designer",
+      "technologies": [
+        "Adobe Illustrator",
+        "Packaging Design"
+      ],
+      "problem": "Kemasan produk memiliki peran penting dalam menarik perhatian konsumen dan menyampaikan informasi produk. Oleh karena itu, produk keripik pisang cokelat membutuhkan identitas visual yang menarik dan mudah dikenali.",
+      "solution": "Merancang kemasan produk dan poster promosi menggunakan Adobe Illustrator dengan memadukan pemilihan warna, ilustrasi karakter, informasi produk, dan elemen promosi untuk menciptakan tampilan produk yang menarik.",
+      "features": [
+        "Desain kemasan bagian depan dan belakang",
+        "Tata letak informasi produk dan label nutrisi",
+        "Desain poster promosi",
+        "Identitas visual dan branding produk"
+      ],
+      "contributions": [
+        "Merancang desain kemasan produk keripik pisang cokelat",
+        "Membuat materi poster untuk kebutuhan promosi produk",
+        "Mengembangkan ilustrasi dan elemen grafis pendukung",
+        "Menerapkan prinsip desain grafis dan komunikasi visual menggunakan Adobe Illustrator"
+      ],
+      "gallery": [],
+      "repositoryUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "project-010",
+      "slug": "official-unila-illustrations",
+      "title": "Ilustrasi Official UNILA",
+      "shortDescription": "Pembuatan ilustrasi digital, maskot, dan aset visual pendukung untuk konten peringatan hari besar nasional dan internasional pada media sosial resmi Universitas Lampung.",
+      "description": "Official UNILA Illustrations merupakan proyek ilustrasi kreatif untuk kebutuhan publikasi media sosial resmi Universitas Lampung. Proyek ini berfokus pada pembuatan ilustrasi digital untuk memperingati berbagai hari besar nasional dan internasional, serta pengembangan maskot dan aset visual pendukung guna memperkuat komunikasi dan identitas visual universitas.",
+      "thumbnail": "/assets/proyek/proyek10.png",
+      "category": "Graphic Design",
+      "featured": false,
+      "status": "Completed",
+      "year": 2025,
+      "role": "Illustrator",
+      "technologies": [
+        "IbisPaint",
+        "Digital Illustration"
+      ],
+      "problem": "Publikasi media sosial membutuhkan konten visual yang kreatif dan relevan untuk menyampaikan pesan peringatan hari besar secara menarik sekaligus mempertahankan identitas visual yang konsisten.",
+      "solution": "Membuat ilustrasi digital orisinal, desain karakter, dan aset visual pendukung yang disesuaikan dengan berbagai tema hari besar nasional dan internasional untuk kebutuhan publikasi media sosial Universitas Lampung.",
+      "features": [
+        "Ilustrasi hari besar nasional dan internasional",
+        "Aset visual pendukung konten media sosial"
+      ],
+      "contributions": [
+        "Membuat lebih dari 30 ilustrasi digital untuk media sosial resmi Universitas Lampung",
+        "Mengembangkan konsep ilustrasi berdasarkan tema peringatan",
+        "Berkolaborasi dengan tim konten dalam mendukung publikasi media sosial"
+      ],
+      "gallery": [],
+      "repositoryUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "project-011",
+      "slug": "robbani-journal-book-cover",
+      "title": "Desain Sampul Buku SD Robbi Rodhiya",
+      "shortDescription": "Perancangan sampul buku edukasi dan ilustrasi digital untuk siswa sekolah dasar dengan menggabungkan visual berwarna, karakter menarik, dan desain ramah anak.",
+      "description": "Robbani Journal Book Cover Design merupakan proyek desain ilustrasi dan publikasi yang dikerjakan berdasarkan pesanan dari SD Robbi Rodhiya. Proyek ini mencakup pembuatan desain sampul buku jurnal edukasi untuk siswa sekolah dasar. Setiap sampul dilengkapi ilustrasi berwarna dan elemen visual tematik untuk menciptakan materi pembelajaran yang lebih menarik dan menyenangkan bagi siswa.",
+      "thumbnail": "/assets/proyek/proyek11.png",
+      "category": "Graphic Design",
+      "featured": false,
+      "status": "Completed",
+      "year": 2025,
+      "role": "Graphic Designer",
+      "technologies": [
+        "Digital Illustration",
+        "IbisPaint",
+        "Graphic Design"
+      ],
+      "problem": "Buku jurnal edukasi untuk siswa sekolah dasar membutuhkan desain sampul yang menarik dan sesuai dengan karakteristik anak-anak, sekaligus mencerminkan tema dan tujuan pembelajaran.",
+      "solution": "Merancang koleksi sampul buku dengan ilustrasi berwarna, karakter ramah anak, dan komposisi visual tematik untuk menghasilkan desain materi edukasi yang menarik dan sesuai dengan kebutuhan siswa sekolah dasar.",
+      "features": [
+        "Desain sampul buku jurnal edukasi",
+        "Ilustrasi karakter ramah anak",
+        "Variasi desain sampul untuk beberapa tingkat kelas"
+      ],
+      "contributions": [
+        "Merancang dan membuat ilustrasi sampul buku untuk SD Robbi Rodhiya",
+        "Mengembangkan ilustrasi karakter orisinal untuk materi edukasi",
+        "Membuat konsep visual berdasarkan tema masing-masing jurnal",
+        "Merancang tata letak yang menarik dan sesuai untuk siswa sekolah dasar"
+      ],
+      "gallery": [],
+      "repositoryUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "project-012",
+      "slug": "university-mascot-illustrations",
+      "title": "Ilustrasi Maskot Event Kampus",
+      "shortDescription": "Perancangan ilustrasi maskot untuk berbagai kegiatan universitas dan organisasi mahasiswa dengan karakter unik yang merepresentasikan identitas dan konsep setiap acara.",
+      "description": "University Mascot Illustrations merupakan proyek desain karakter yang berfokus pada pembuatan ilustrasi maskot untuk berbagai kegiatan universitas dan organisasi mahasiswa. Proyek ini mencakup desain maskot PKKMB Fakultas Teknik Universitas Lampung, maskot resmi Universitas Lampung yaitu RUSANILA, serta maskot EEA HIMATRO UNILA. Setiap karakter dikembangkan dengan ciri khas, kostum, dan aksesori yang disesuaikan dengan identitas, tema, serta karakteristik masing-masing kegiatan.",
+      "thumbnail": "/assets/proyek/proyek12.png",
+      "category": "Graphic Design",
+      "featured": false,
+      "status": "Completed",
+      "year": 2024,
+      "role": "Graphic Designer",
+      "technologies": [
+        "Digital Illustration",
+        "IbisPaint",
+        "Character Design"
+      ],
+      "problem": "Kegiatan universitas dan organisasi mahasiswa membutuhkan karakter visual yang khas untuk merepresentasikan identitas, menyampaikan tema acara, dan menciptakan identitas visual yang mudah dikenali.",
+      "solution": "Mengembangkan konsep maskot dan ilustrasi karakter khusus dengan tampilan, kostum, serta elemen visual yang disesuaikan dengan identitas dan tujuan masing-masing kegiatan universitas maupun organisasi mahasiswa.",
+      "features": [
+        "Desain karakter dan maskot khusus",
+        "Representasi identitas visual melalui ilustrasi karakter"
+      ],
+      "contributions": [
+        "Merancang ilustrasi maskot PKKMB Fakultas Teknik UNILA 2023 dan 2024",
+        "Membuat maskot RUSANILA untuk Universitas Lampung",
+        "Merancang maskot EEA HIMATRO UNILA 2024",
+        "Mengembangkan konsep karakter unik berdasarkan identitas dan tema setiap kegiatan"
+      ],
+      "gallery": [],
+      "repositoryUrl": "",
+      "liveUrl": ""
     }
   ]
 }
